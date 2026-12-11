@@ -1,0 +1,11 @@
+{
+ "adds": [
+  "A VOD title shows its TMDB ID number at the top right; press it to open the title on TMDB; Back returns to Aerial."
+ ],
+ "fixes": [],
+ "format": 1,
+ "level": 1,
+ "sha256": "10bb527f043d1b96816f0ec5ebf4b5babfd382f94318367a5090e39c183b6838",
+ "size": 992556,
+ "version": "1.02"
+}
