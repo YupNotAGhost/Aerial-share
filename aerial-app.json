@@ -1,0 +1,11 @@
+{
+ "adds": [],
+ "fixes": [
+  "Leaving the full screen brings the guide back to the channel you are watching, instead of to the first channel."
+ ],
+ "format": 1,
+ "level": 1,
+ "sha256": "a63b937f11dd4975af89efc6d0db106bd5c81691e2acc02c8f4358f321491eef",
+ "size": 1021292,
+ "version": "1.07"
+}
